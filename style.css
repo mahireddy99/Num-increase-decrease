@@ -1,0 +1,28 @@
+body {
+  font-family: Verdana;
+  font-size: 2em;
+}
+
+#countlabel {
+  display: block;
+  text-align: center;
+  font-size: 7em;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+#btnContainer {
+  text-align: center;
+}
+
+.btnclass {
+  padding: 10px 20px;
+  font-size: 1.5em;
+  background-color: blueviolet;
+  color: rgb(9, 9, 9);
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+.btnclass:hover {
+  background-color: blanchedalmond;
+}
